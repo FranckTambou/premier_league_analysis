@@ -79,48 +79,9 @@ premier-league-analysis/
 ├── requirements.txt                 # Dépendances
 └── .gitignore                       # Fichiers à ignorer
 ```
-
 ---
 
-## 📚 Sections de l'Analyse (Barème: 20 pts)
 
-| Section | Thème | Points | Contenus |
-|---------|-------|--------|----------|
-| **1** | Prise en main & Qualité des données | 3 | Structure, valeurs manquantes, cohérence |
-| **2** | Analyses univariées | 2 | Distributions, statistiques descriptives |
-| **3** | Feature engineering | 3 | Variables temporelles, dérivées, classements |
-| **4** | Bivariées & Corrélation | 3 | Scatter plots, matrice, Pearson vs Spearman |
-| **5** | Analyse croisée | 2 | Avantage terrain, heatmaps |
-| **6** | Régression | 3 | Simple, multiple, résidus |
-| **7** | ACP | 2 | Réduction dimensionnelle, loadings, biplot |
-| **8** | Synthèse & Recommandations | 2 | Insights, limites, questions ouvertes |
-
----
-
-## 🔍 Résultats Clés (Spoilers!)
-
-### 🥇 Avantage du terrain
-- **Taux de victoire domicile:** 44.7%
-- **Taux de victoire extérieur:** 27.5%
-- **Écart:** 17.2% (très significatif!)
-- **Impact huis clos 2020-21:** Baisse de 4.7% (le public compte!)
-
-### ⚽ Prédiction des buts
-- **Corrélation (Tirs cadrés ↔ Buts):** r = 0.764 (très forte!)
-- **Modèle simple R²:** 0.584 (58.4% de variance expliquée)
-- **Équation:** Buts = 0.077 + 0.365 × Tirs_cadrés
-
-### 🏆 Dominance de Manchester City
-- **Moyenne:** 92.2 pts/saison (sur 5 ans)
-- **Champions:** 2019-20, 2020-21, 2021-22, 2023-24
-- **Buts/match:** 2.04 (meilleure offensive)
-
-### 📊 ACP
-- **PC1 (26.8%):** Intensité offensive (tirs, tirs cadrés)
-- **PC2 (19.8%):** Discipline (fautes, cartons)
-- **4 composantes:** 71.8% de variance
-
----
 
 ## 📝 Technologies Utilisées
 
@@ -164,6 +125,4 @@ Les contributions sont bienvenues! Pour proposer des améliorations:
 
 Si tu as des questions sur l'analyse ou le code, ouvre une **Issue** sur GitHub!
 
----
 
-**Dernière mise à jour:** Mai 2024
