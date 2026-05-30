@@ -97,10 +97,10 @@ premier-league-analysis/
 
 ## 👤 Auteur
 
-**Analyste Data** - Cabinet de Conseil Sportif
+**Analyste Data** - TAMBOU Franck & WETE Ange & TCHATCHOUA Biolohf
 - Formation: HETIC MD4
-- Date: 2024
-- Email: [ton-email]
+- Date: 2026
+- Email: [k.tambou@yahoo.com]
 
 ---
 
